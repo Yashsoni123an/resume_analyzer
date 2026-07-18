@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # resume_analyser
 A smart AI-powered tool that scans your resume against a target job description, identifies matched and missing skills, highlights unmet requirements, and provides a precise compatibility score to help you optimize your application for ATS success.
 # 📄 Resume Analyzer
@@ -63,3 +64,7 @@ python -m spacy download en_core_web_sm
 
 # Run the server
 python app.py
+=======
+# resume_analyzer
+AI-powered Resume Analyzer built with Streamlit, LangChain, and Groq. It parses PDF resumes, extracts structured candidate data, matches resumes with job descriptions, calculates a match score, identifies skills, strengths, gaps, and generates an AI-powered hiring summary.
+>>>>>>> da8d9e1b37455739c50859ff81ac0552c8132356

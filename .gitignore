@@ -216,4 +216,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+<<<<<<< HEAD
 .
+=======
+>>>>>>> da8d9e1b37455739c50859ff81ac0552c8132356
